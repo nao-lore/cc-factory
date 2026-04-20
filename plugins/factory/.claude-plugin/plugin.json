@@ -1,0 +1,6 @@
+{
+  "name": "factory",
+  "version": "1.0.0",
+  "description": "Micro-product manufacturing line. Ship small, measure fast, scale what works.",
+  "skills": ["factory"]
+}

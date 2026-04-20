@@ -1,0 +1,16 @@
+{
+  "name": "cc-factory",
+  "version": "1.0.0",
+  "description": "Micro-product manufacturing line for solo builders. Secretary-driven virtual organization optimized for shipping small products, SEO, and passive income.",
+  "author": "nao-lore",
+  "license": "MIT",
+  "plugins": ["factory"],
+  "repository": "nao-lore/cc-factory",
+  "keywords": [
+    "micro-saas",
+    "passive-income",
+    "seo",
+    "solo-builder",
+    "virtual-organization"
+  ]
+}
